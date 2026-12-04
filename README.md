@@ -1,7 +1,7 @@
 ![👋 Hi, my name is Ranjit Pandey - Alias: Solitary Fable](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/79731568097599.5b50bca477735.jpg)
 
 
-![Profile views](https://komarev.com/ghpvc/?username=SolitaryFabl3&label=Profile%20views&color=0e75b6&style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=RanzKshetri&label=Profile%20views&color=0e75b6&style=flat)
 
 # 👋 Hi, I'm Ranjit Pandey - **Alias: Solitary Fable**
 
@@ -78,14 +78,14 @@ Passionate about protecting systems and data from evolving threats. Focused on v
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SolitaryFabl3&show_icons=true&theme=dark&cache_seconds=1800)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RanzKshetri&show_icons=true&theme=dark&cache_seconds=1800)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=SolitaryFabl3&theme=dark&cache_seconds=1800)
+![GitHub Streak](https://streak-stats.demolab.com/?user=RanzKshetri&theme=dark&cache_seconds=1800)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SolitaryFabl3&layout=compact&theme=dark&cache_seconds=1800)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RanzKshetri&layout=compact&theme=dark&cache_seconds=1800)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=SolitaryFabl3&theme=radical)
+![Trophies](https://github-profile-trophy.vercel.app/?username=RanzKshetri&theme=radical)
